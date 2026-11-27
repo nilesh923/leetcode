@@ -90,6 +90,7 @@ QUestion solved by me on the leetcode platform
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nilesh923/leetocde/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/nilesh923/leetocde/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/nilesh923/leetocde/tree/master/0485-max-consecutive-ones) |
+| [0622-design-circular-queue](https://github.com/nilesh923/leetocde/tree/master/0622-design-circular-queue) |
 | [0724-find-pivot-index](https://github.com/nilesh923/leetocde/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/nilesh923/leetocde/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nilesh923/leetocde/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -153,6 +154,7 @@ QUestion solved by me on the leetcode platform
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nilesh923/leetocde/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/nilesh923/leetocde/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/nilesh923/leetocde/tree/master/0234-palindrome-linked-list) |
+| [0622-design-circular-queue](https://github.com/nilesh923/leetocde/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/nilesh923/leetocde/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/nilesh923/leetocde/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -173,4 +175,12 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/nilesh923/leetocde/tree/master/0234-palindrome-linked-list) |
+## Design
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/nilesh923/leetocde/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/nilesh923/leetocde/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
