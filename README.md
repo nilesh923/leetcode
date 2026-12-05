@@ -33,6 +33,7 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/nilesh923/leetocde/tree/master/0020-valid-parentheses) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nilesh923/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/nilesh923/leetocde/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nilesh923/leetocde/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/nilesh923/leetocde/tree/master/1598-crawler-log-folder) |
@@ -196,4 +197,16 @@ QUestion solved by me on the leetcode platform
 | ------- |
 | [0705-design-hashset](https://github.com/nilesh923/leetocde/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nilesh923/leetocde/tree/master/0706-design-hashmap) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/nilesh923/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/nilesh923/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/nilesh923/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
