@@ -1,15 +1,17 @@
 class Solution {
-    public void reverseString(char[] s) {
-        int i =0;
-        int j = s.length-1;
-        while(i<j){
-            char temp = s[i];
-            s[i]= s[j];
-            s[j]= temp;
-            i++;
-            j--;
+    public void reversestghlp(char[] s,int strt,int ed){
+        if(strt>=ed){
+            return;
         }
-        
-    //return  Arrays.toString(s);  please return type dekha liya karo
+        char temp = s[strt];
+        s[strt]=s[ed];
+        s[ed]=temp;
+
+    reversestghlp(s,strt+1,ed-1);
+    }
+
+    public void reverseString(char[] s) {
+        reversestghlp(s,0,s.length-1);
+             
     }
 }
