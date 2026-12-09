@@ -9,23 +9,26 @@
  * }
  */
 class Solution {
+    public void swphelp(ListNode prev, ListNode head) {
+        if(head == null || head.next == null){
+            return;
+        }
+         ListNode curr = head;
+         ListNode second = curr.next;
+         curr.next = second.next;
+         second.next = curr;
+         prev.next = second;
+        prev = curr;
+        head = prev.next;
+        swphelp(prev,head);
+    }
+
     public ListNode swapPairs(ListNode head) {
         ListNode dummy = new ListNode(-1);
         dummy.next = head;
-        ListNode p =  dummy;
-        while(head != null && head.next != null){
-            ListNode first = head;
-            
-            ListNode second = head.next;
+        ListNode p = dummy;
+        swphelp(p,head);
+        return dummy.next;
 
-            first.next = second.next;
-            second.next = first;
-            p.next =second;
-
-            p = first;
-            head = p.next;
-
-        }
-    return dummy.next;
     }
 }
