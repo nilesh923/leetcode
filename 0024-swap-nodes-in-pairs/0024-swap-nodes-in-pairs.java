@@ -18,9 +18,9 @@ class Solution {
          curr.next = second.next;
          second.next = curr;
          prev.next = second;
-        prev = curr;
-        head = prev.next;
-        swphelp(prev,head);
+        //prev = curr;
+        //head = prev.next;
+        swphelp(curr,curr.next);
     }
 
     public ListNode swapPairs(ListNode head) {
