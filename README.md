@@ -205,6 +205,7 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/nilesh923/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/nilesh923/leetocde/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -213,4 +214,9 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/nilesh923/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/nilesh923/leetocde/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/nilesh923/leetocde/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
