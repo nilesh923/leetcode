@@ -14,17 +14,23 @@
  * }
  */
 class Solution {
-    public TreeNode searchBST(TreeNode root, int val) {
+    public TreeNode BSThelp(TreeNode root,int val){
         TreeNode curr = root;
-        while(curr != null){
-            if(curr.val == val){
+        int vall = val;
+       // while( curr != null){
+            if(curr == null){
+                return null;
+            }else
+            if(curr.val == vall){
                 return curr;
-            }else if(curr.val <val){
-                curr = curr.right;
+            }else if(curr.val > vall){
+              return BSThelp(curr.left,vall);
             }else{
-                curr = curr.left;
+               return  BSThelp(curr.right,vall);
             }
-        }
-    return null;
+       // }
+    }
+    public TreeNode searchBST(TreeNode root, int val) {
+        return BSThelp(root,val);
     }
 }
