@@ -92,6 +92,7 @@ QUestion solved by me on the leetcode platform
 | [0088-merge-sorted-array](https://github.com/nilesh923/leetocde/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/nilesh923/leetocde/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nilesh923/leetocde/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/nilesh923/leetocde/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/nilesh923/leetocde/tree/master/0485-max-consecutive-ones) |
 | [0622-design-circular-queue](https://github.com/nilesh923/leetocde/tree/master/0622-design-circular-queue) |
@@ -121,6 +122,7 @@ QUestion solved by me on the leetcode platform
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/nilesh923/leetocde/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/nilesh923/leetocde/tree/master/1480-running-sum-of-1d-array) |
 ## Greedy
@@ -144,6 +146,7 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nilesh923/leetocde/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/nilesh923/leetocde/tree/master/0287-find-the-duplicate-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/nilesh923/leetocde/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Quicksort
@@ -219,4 +222,8 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/nilesh923/leetocde/tree/master/0700-search-in-a-binary-search-tree) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
