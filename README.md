@@ -97,6 +97,7 @@ QUestion solved by me on the leetcode platform
 | [0287-find-the-duplicate-number](https://github.com/nilesh923/leetocde/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/nilesh923/leetocde/tree/master/0485-max-consecutive-ones) |
 | [0622-design-circular-queue](https://github.com/nilesh923/leetocde/tree/master/0622-design-circular-queue) |
+| [0643-maximum-average-subarray-i](https://github.com/nilesh923/leetocde/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/nilesh923/leetocde/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nilesh923/leetocde/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/nilesh923/leetocde/tree/master/0724-find-pivot-index) |
@@ -228,5 +229,6 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/nilesh923/leetocde/tree/master/0643-maximum-average-subarray-i) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nilesh923/leetocde/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 <!---LeetCode Topics End-->
