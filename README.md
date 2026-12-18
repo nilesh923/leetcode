@@ -11,6 +11,7 @@ QUestion solved by me on the leetcode platform
 | [0202-happy-number](https://github.com/nilesh923/leetocde/tree/master/0202-happy-number) |
 | [0705-design-hashset](https://github.com/nilesh923/leetocde/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nilesh923/leetocde/tree/master/0706-design-hashmap) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nilesh923/leetocde/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/nilesh923/leetocde/tree/master/3120-count-the-number-of-special-characters-i) |
 ## String
 |  |
@@ -107,6 +108,7 @@ QUestion solved by me on the leetcode platform
 | [1920-build-array-from-permutation](https://github.com/nilesh923/leetocde/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/nilesh923/leetocde/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/nilesh923/leetocde/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nilesh923/leetocde/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/nilesh923/leetocde/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Simulation
 |  |
@@ -226,4 +228,5 @@ QUestion solved by me on the leetcode platform
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nilesh923/leetocde/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 <!---LeetCode Topics End-->
