@@ -8,6 +8,7 @@ QUestion solved by me on the leetcode platform
 | ------- |
 | [0001-two-sum](https://github.com/nilesh923/leetocde/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/nilesh923/leetocde/tree/master/0141-linked-list-cycle) |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/nilesh923/leetocde/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/nilesh923/leetocde/tree/master/0219-contains-duplicate-ii) |
 | [0705-design-hashset](https://github.com/nilesh923/leetocde/tree/master/0705-design-hashset) |
@@ -21,6 +22,7 @@ QUestion solved by me on the leetcode platform
 | [0058-length-of-last-word](https://github.com/nilesh923/leetocde/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/nilesh923/leetocde/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/nilesh923/leetocde/tree/master/0151-reverse-words-in-a-string) |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
 | [0344-reverse-string](https://github.com/nilesh923/leetocde/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/nilesh923/leetocde/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nilesh923/leetocde/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -183,6 +185,7 @@ QUestion solved by me on the leetcode platform
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/nilesh923/leetocde/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -207,6 +210,7 @@ QUestion solved by me on the leetcode platform
 ## Hash Function
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
 | [0705-design-hashset](https://github.com/nilesh923/leetocde/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/nilesh923/leetocde/tree/master/0706-design-hashmap) |
 ## Tree
@@ -230,8 +234,21 @@ QUestion solved by me on the leetcode platform
 ## Sliding Window
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/nilesh923/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/nilesh923/leetocde/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/nilesh923/leetocde/tree/master/0643-maximum-average-subarray-i) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nilesh923/leetocde/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/nilesh923/leetocde/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
